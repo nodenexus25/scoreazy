@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Book personalized counseling & mentorship sessions for students. First session free! Empower your child with Scoreazy." />
+  <title>Scoreazy Counseling & Mentorship</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #ff6b35;
+      --accent: #4dabf7;
+      --light: #f9f9f9;
+      --dark: #1a1a1a;
+    }
+
+    * {
+      box-sizing: border-box;
+      padding: 0;
+      margin: 0;
+    }
+
+    body {
+      font-family: 'Rubik', sans-serif;
+      background-color: var(--light);
+      color: var(--dark);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: white;
+      padding: 2rem 1rem;
+      text-align: center;
+      animation: fadeInDown 1s ease-out;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    nav {
+      background: white;
+      padding: 1rem;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+
+    nav a {
+      color: var(--primary);
+      text-decoration: none;
+      margin: 0 1rem;
+      font-weight: 600;
+    }
+
+    section {
+      padding: 4rem 1rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .hero {
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 2rem;
+      color: var(--primary);
+    }
+
+    .features, .steps {
+      display: grid;
+      gap: 2rem;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      margin-top: 2rem;
+    }
+
+    .card {
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+    }
+
+    .card h3 {
+      margin-bottom: 0.5rem;
+      color: var(--accent);
+    }
+
+    .cta h2 {
+      color: var(--primary);
+      text-align: center;
+    }
+
+    .cta p {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    form {
+      background: white;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    form label {
+      display: block;
+      margin-top: 1rem;
+      margin-bottom: 0.3rem;
+      font-weight: 600;
+    }
+
+    form input, form textarea {
+      width: 100%;
+      padding: 0.75rem;
+      border: 2px solid #ddd;
+      border-radius: 8px;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+    }
+
+    form input:focus, form textarea:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 5px rgba(77, 171, 247, 0.5);
+      outline: none;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 1.5rem;
+      padding: 0.75rem 2rem;
+      background: var(--primary);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #ff874c;
+    }
+
+    footer {
+      background: #111;
+      color: #ddd;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+
+    footer a {
+      color: #ff6b35;
+      text-decoration: none;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 1000;
+    }
+
+    .whatsapp-float img {
+      width: 60px;
+      height: 60px;
+      cursor: pointer;
+    }
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+
+      .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Scoreazy Mentorship Program</h1>
+    <p>Personalized guidance for every student. First session FREE!</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#steps">How It Works</a>
+    <a href="#booking">Book Now</a>
+  </nav>
+
+  <section id="about" class="hero">
+    <h2>Why Our Mentorship Program Works</h2>
+    <p>Backed by psychology, AI, and real educators. We help students build confidence, discipline, and a learning mindset.</p>
+    <div class="features">
+      <div class="card">
+        <h3>🎯 Goal Setting</h3>
+        <p>Students learn to break big goals into manageable weekly targets.</p>
+      </div>
+      <div class="card">
+        <h3>💬 Weekly Check-ins</h3>
+        <p>Live sessions to review progress and tackle roadblocks.</p>
+      </div>
+      <div class="card">
+        <h3>👥 Parent Collaboration</h3>
+        <p>We help parents support their child better with regular updates.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps">
+    <h2 style="text-align:center; margin-bottom: 2rem;">How It Works</h2>
+    <div class="steps">
+      <div class="card">
+        <h3>📝 Step 1: Book a Free Session</h3>
+        <p>Fill the form and we’ll connect you with a mentor best suited for your child’s needs.</p>
+      </div>
+      <div class="card">
+        <h3>📈 Step 2: Personalized Roadmap</h3>
+        <p>We assess challenges and prepare a growth plan with actionable steps.</p>
+      </div>
+      <div class="card">
+        <h3>🌟 Step 3: Weekly Guidance</h3>
+        <p>Live sessions + support help your child stay motivated and consistent.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="booking" class="cta">
+    <div class="container">
+      <h2>Book Your Free Session Now</h2>
+      <p>Let’s understand your child’s challenges and build a custom support path. First session is absolutely free!</p>
+
+      <form id="bookingForm" style="margin-top: 2rem; text-align: left; max-width: 600px; margin-inline: auto;">
+        <label for="name">Full Name*</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email Address*</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="phone">Phone Number*</label>
+        <input type="tel" id="phone" name="phone" required pattern="[0-9]{10}" placeholder="10-digit number" />
+
+        <label for="date">Preferred Session Date</label>
+        <input type="date" id="date" name="date" />
+
+        <label for="message">Any Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Tell us a bit about your goals..."></textarea>
+
+        <button type="submit" class="btn">Submit Booking</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Scoreazy. All rights reserved.</p>
+    <p><a href="#">Privacy Policy</a> | <a href="#">Terms of Use</a></p>
+  </footer>
+
+  <a href="https://wa.me/919999999999" class="whatsapp-float" target="_blank">
+    <img src="https://img.icons8.com/color/96/000000/whatsapp--v1.png" alt="Chat on WhatsApp">
+  </a>
+
+  <script>
+    document.getElementById("bookingForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const name = this.name.value.trim();
+      const email = this.email.value.trim();
+      const phone = this.phone.value.trim();
+      if (!name || !email || !phone) {
+        alert("Please fill in all required fields.");
+        return;
+      }
+      if (!/^[0-9]{10}$/.test(phone)) {
+        alert("Phone number must be 10 digits.");
+        return;
+      }
+      alert("✅ Booking submitted! Our team will contact you shortly.");
+      window.location.href = "thankyou.html";
+    });
+  </script>
+</body>
+</html>
